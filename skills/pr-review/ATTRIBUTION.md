@@ -16,6 +16,8 @@
 
 Matt Pocock's later revision also informed how explicitly scoped working-tree reviews enumerate untracked files. [Code Review at the reviewed revision](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/code-review/SKILL.md)
 
+Original work in PR Review is available under the [MIT License](LICENSE).
+
 The copyright and license notices for the named open-source works accompany this file. Each notice identifies the upstream work it covers. [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
 Gemini 4 Carbon and Claude Fable 5.2 contributed design feedback through exercises on stacked PRs and follow-up fixes.

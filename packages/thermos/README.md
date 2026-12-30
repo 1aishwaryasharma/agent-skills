@@ -14,7 +14,7 @@ The rubrics are shared markdown. Only the orchestration glue differs per tool.
 ### Option A: symlinks (Claude Code and Codex)
 
 ```sh
-git clone --branch v0.2.0 https://github.com/1aishwaryasharma/agent-skills.git
+git clone --branch v0.2.1 https://github.com/1aishwaryasharma/agent-skills.git
 cd agent-skills/packages/thermos
 ./install.sh          # both tools
 # ./install.sh --codex  # Codex only

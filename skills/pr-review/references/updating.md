@@ -27,10 +27,10 @@ For a linked installation, confirm the link resolves to the maintained checkout 
 
 For a copied installation, first export the **previously installed** tag to a temporary directory with `git archive PREVIOUS_TAG skills/pr-review` and extract it there. Compare that exported skill directory to each existing copy with `git diff --no-index --no-ext-diff --no-textconv -- OLD_SKILL INSTALLED_SKILL`. Proceed on exit 0. If the old revision is unknown or any comparison differs or fails, preserve the installed copy and reconcile the differences before reinstalling. This check also applies before a rollback. Run the installer only for copied targets; update linked authoring checkouts with Git.
 
-Select the reviewed release to install. This example pins the tested CLI and the first public collection release.
+Select the reviewed release to install. This example pins the tested CLI and the MIT-licensed collection release.
 
 ```sh
-npx skills@1.12.2 add 1aishwaryasharma/agent-skills@v0.2.0 --skill pr-review -g -a codex claude-code cursor antigravity --copy
+npx skills@1.12.2 add 1aishwaryasharma/agent-skills@v0.2.1 --skill pr-review -g -a codex claude-code cursor antigravity --copy
 ```
 
 To rehearse an upgrade or rollback before publication, select the revision in a trusted local source checkout, pass its absolute path in place of the repository and tag, and omit `-g` in a disposable project. For a Thermos port installed by symlink, fast-forward its trusted source checkout to the reviewed port release. For a plugin installation, use the reviewed plugin release that contains the updated roles and rubrics. Standalone third-party skills retain their own upstream installation channels. [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
