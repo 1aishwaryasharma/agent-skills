@@ -1,0 +1,9 @@
+{
+  "name": "thermos",
+  "version": "1.1.0",
+  "description": "Thermo-nuclear branch review: a deep correctness/security audit and a strict code-quality audit run as parallel read-only subagents, then synthesized into one prioritized list. Port of Cursor's thermos plugin for Claude Code and Codex.",
+  "author": { "name": "Aishwarya Sharma" },
+  "repository": "https://github.com/1aishwaryasharma/agent-skills",
+  "license": "MIT",
+  "keywords": ["code-review", "security-review", "code-quality", "subagents", "thermos"]
+}

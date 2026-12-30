@@ -1,0 +1,5 @@
+interface:
+  display_name: "Thermos"
+  short_description: "Parallel bug/security + code-quality branch review"
+policy:
+  allow_implicit_invocation: false

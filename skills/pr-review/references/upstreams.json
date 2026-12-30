@@ -1,0 +1,48 @@
+{
+  "thermos": {
+    "repo": "cursor/plugins",
+    "reviewed": "ecc249f1e306fc64ddf83c7bed16cacf7c2239db",
+    "routine": true,
+    "paths": ["thermos"]
+  },
+  "pstack": {
+    "repo": "cursor/plugins",
+    "reviewed": "ca782ed8b3c2c521cead8e1720d55c3a5dbf2347",
+    "routine": true,
+    "paths": ["pstack/skills/blast-radius", "pstack/skills/interrogate", "pstack/LICENSE"]
+  },
+  "matt-pocock": {
+    "repo": "mattpocock/skills",
+    "reviewed": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "decision": "Adopted explicit untracked-file enumeration for local working-tree reviews. Pinned PR comparisons keep their commit scope.",
+    "routine": true,
+    "paths": ["skills/engineering/code-review", "LICENSE"]
+  },
+  "superpowers": {
+    "repo": "obra/superpowers",
+    "reviewed": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "decision": "The existing fix-recheck workflow already avoids adding a full review after every plan task.",
+    "paths": ["skills/requesting-code-review", "skills/receiving-code-review", "LICENSE"]
+  },
+  "addy-osmani": {
+    "repo": "addyosmani/agent-skills",
+    "reviewed": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "decision": "The Thermos installation check already resolves both the checked path and its containment root.",
+    "paths": ["skills/code-review-and-quality", "LICENSE"]
+  },
+  "wshobson": {
+    "repo": "wshobson/agents",
+    "reviewed": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+    "paths": ["plugins/developer-essentials/skills/code-review-excellence", "LICENSE"]
+  },
+  "anthropic-code-review": {
+    "repo": "anthropics/claude-plugins-official",
+    "reviewed": "669039194fe272fe458c3c112cb6441b6dcc25a2",
+    "paths": ["plugins/code-review"]
+  },
+  "anthropic-pr-review-toolkit": {
+    "repo": "anthropics/claude-plugins-official",
+    "reviewed": "669039194fe272fe458c3c112cb6441b6dcc25a2",
+    "paths": ["plugins/pr-review-toolkit"]
+  }
+}

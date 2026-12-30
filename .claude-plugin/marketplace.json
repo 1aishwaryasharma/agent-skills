@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills",
+  "description": "Reusable agent skills and plugins",
+  "owner": {
+    "name": "Aishwarya Sharma"
+  },
+  "plugins": [
+    {
+      "name": "thermos",
+      "source": "./packages/thermos/plugins/thermos",
+      "description": "Parallel bug/security + code-quality branch review with a synthesized verdict"
+    }
+  ]
+}
